@@ -11,6 +11,7 @@
 
     <h1>席替えルーレット</h1>
     <p>全24席 / 参加者21人 / 空席3席</p>
+    <p>事前に決定した座席の発表</p>
 
     <div class="seat-map">
         <div class="group group-a"></div>
@@ -25,6 +26,17 @@
         <button id="stop">ストップ</button>
         <button id="reset">リセット</button>
         <button id="fullscreen">全画面表示</button>
+    </div>
+
+    <div class="sound-settings">
+        <label>
+            <input type="checkbox" id="sound" checked>
+            効果音
+        </label>
+
+        <label for="volume">音量</label>
+        <input type="range" id="volume" min="0" max="100" value="50">
+        <span id="volume-value">50%</span>
     </div>
 
     <script src="script.js"></script>

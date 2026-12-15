@@ -112,26 +112,50 @@ button:active {
     transform: scale(0.96);
 }
 
-#reset {
-    background-color: #ffffff;
-    color: #334155;
-    border-color: #a3afbf;
-}
-
-#reset:hover {
-    background-color: #e9edf2;
-}
-
-/* 全画面ボタン */
-
+#reset,
 #fullscreen {
     background-color: #ffffff;
     color: #334155;
     border-color: #a3afbf;
 }
 
+#reset:hover,
 #fullscreen:hover {
     background-color: #e9edf2;
+}
+
+/* 効果音設定 */
+
+.sound-settings {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px auto;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.sound-settings label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#sound {
+    accent-color: #334155;
+    cursor: pointer;
+}
+
+#volume {
+    width: 130px;
+    accent-color: #334155;
+    cursor: pointer;
+}
+
+#volume-value {
+    min-width: 40px;
 }
 
 /* 全画面表示 */
@@ -176,5 +200,9 @@ html:fullscreen .seat {
     button {
         font-size: 14px;
         padding: 12px 18px;
+    }
+
+    .sound-settings {
+        gap: 10px;
     }
 }
