@@ -1,0 +1,87 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f8f6fc;
+    color: #444;
+    text-align: center;
+    margin: 0;
+    padding: 30px 10px;
+}
+
+h1 {
+    color: #9675b5;
+}
+
+.seat-map {
+    display: grid;
+    grid-template-columns: 2fr 4fr 2fr;
+    grid-template-rows: repeat(3, auto);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 10px;
+}
+
+.group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4px;
+}
+
+.group-a {
+    grid-area: 1 / 1;
+}
+
+.group-b {
+    grid-area: 1 / 2;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.group-c {
+    grid-area: 1 / 3;
+}
+
+.group-d {
+    grid-area: 2 / 3;
+}
+
+.group-e {
+    grid-area: 3 / 3;
+}
+
+.seat {
+    background-color: #e9e0f5;
+    border: 2px solid #c5b1dd;
+    border-radius: 8px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: #9675b5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #80619e;
+}
