@@ -122,6 +122,36 @@ button:active {
     background-color: #e9edf2;
 }
 
+/* 全画面ボタン */
+
+#fullscreen {
+    background-color: #ffffff;
+    color: #334155;
+    border-color: #a3afbf;
+}
+
+#fullscreen:hover {
+    background-color: #e9edf2;
+}
+
+/* 全画面表示 */
+
+html:fullscreen {
+    background-color: #f5f7fa;
+}
+
+html:fullscreen .seat-map {
+    max-width: 1400px;
+    gap: 30px;
+}
+
+html:fullscreen .seat {
+    min-height: clamp(45px, 10vh, 100px);
+    font-size: clamp(16px, 2.5vw, 32px);
+}
+
+/* スマホ対応 */
+
 @media (max-width: 600px) {
     body {
         padding: 20px 8px;

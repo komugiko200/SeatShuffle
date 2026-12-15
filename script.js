@@ -105,3 +105,23 @@ document.getElementById("reset").addEventListener("click", () => {
 
     displaySeats(initialSeats);
 });
+// 全画面表示
+const fullscreenButton = document.getElementById("fullscreen");
+
+fullscreenButton.addEventListener("click", async () => {
+    try {
+        if (!document.fullscreenElement) {
+            await document.documentElement.requestFullscreen();
+        } else {
+            await document.exitFullscreen();
+        }
+    } catch (error) {
+        alert("全画面表示に切り替えられませんでした");
+    }
+});
+
+document.addEventListener("fullscreenchange", () => {
+    fullscreenButton.textContent = document.fullscreenElement
+        ? "全画面解除"
+        : "全画面表示";
+});
